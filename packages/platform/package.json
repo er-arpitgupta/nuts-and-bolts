@@ -1,0 +1,31 @@
+{
+  "name": "@nb/platform",
+  "private": true,
+  "version": "3.0.0",
+  "description": "Framework-level building blocks shared by the Nuts & Bolts storefronts: i18n engine, theme, preferences, URL state, persisted stores and helpers.",
+  "type": "module",
+  "exports": {
+    "./i18n": "./src/i18n/index.ts",
+    "./i18n/registry": "./src/i18n/registry.ts",
+    "./api/*": "./src/api/*.ts",
+    "./config/*": "./src/config/*.ts",
+    "./hooks/*": "./src/hooks/*.ts",
+    "./lib/*": "./src/lib/*.ts",
+    "./model/*": "./src/model/*.ts",
+    "./preferences/*": "./src/preferences/*.ts",
+    "./theme/*": "./src/theme/*.ts"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.108.7",
+    "clsx": "^2.1.1",
+    "react-router": "^7.18.7",
+    "tailwind-merge": "^3.7.3",
+    "zustand": "^5.1.0"
+  },
+  "peerDependencies": {
+    "react": "^19.1.1"
+  },
+  "devDependencies": {
+    "@nb/test-utils": "*"
+  }
+}

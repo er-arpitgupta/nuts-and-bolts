@@ -1,0 +1,18 @@
+{
+  "name": "@nb/test-utils",
+  "private": true,
+  "version": "3.0.0",
+  "description": "Test helpers shared by the Nuts & Bolts workspaces: jsdom setup, render helpers, dictionary checks.",
+  "type": "module",
+  "exports": {
+    "./setup": "./src/setup.ts",
+    "./render": "./src/render.tsx",
+    "./dictionary": "./src/dictionary.ts",
+    "./fixtures/products.json": "./fixtures/products.json"
+  },
+  "dependencies": {
+    "@nb/platform": "*",
+    "@tanstack/react-query": "^5.108.7",
+    "react-router": "^7.18.7"
+  }
+}

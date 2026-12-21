@@ -1,0 +1,29 @@
+/* Nuts & Bolts Shop styles: the shared design system with the Shop's brand colours. */
+@import "@nb/ui/styles.css";
+
+/* The shared packages live outside this app's folder; scan them for class names too. */
+@source "../../../../../packages";
+
+/* Shop brand: rose primary and teal accent (Trade uses indigo and amber). Contrast-checked. */
+:root {
+  --primary: oklch(0.535 0.205 12);
+  --primary-hover: oklch(0.48 0.19 12);
+  --primary-soft: oklch(0.965 0.018 12);
+  --primary-soft-fg: oklch(0.44 0.17 12);
+  --accent: oklch(0.56 0.105 190);
+  --accent-soft: oklch(0.962 0.028 190);
+  --accent-soft-fg: oklch(0.42 0.085 195);
+  --ring: oklch(0.6 0.2 12);
+}
+
+:root[data-theme="dark"] {
+  --primary: oklch(0.72 0.155 12);
+  --primary-hover: oklch(0.78 0.125 12);
+  --primary-fg: oklch(0.18 0.045 12);
+  --primary-soft: oklch(0.28 0.075 12);
+  --primary-soft-fg: oklch(0.86 0.08 12);
+  --accent: oklch(0.78 0.115 190);
+  --accent-soft: oklch(0.28 0.05 195);
+  --accent-soft-fg: oklch(0.86 0.075 190);
+  --ring: oklch(0.8 0.11 12);
+}

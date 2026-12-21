@@ -1,0 +1,31 @@
+/* Home hero: slow drifting colour fields, a faded grid and floating cards (reduced motion stops them). */
+@keyframes hero-drift {
+  0%,
+  100% {
+    translate: 0 0;
+    scale: 1;
+  }
+  50% {
+    translate: 3rem -2rem;
+    scale: 1.12;
+  }
+}
+
+@keyframes hero-float {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -0.6rem;
+  }
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(to right, var(--color-border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--color-border) 1px, transparent 1px);
+  background-size: 2.75rem 2.75rem;
+  mask-image: radial-gradient(ellipse 75% 65% at 25% 35%, #000 20%, transparent 75%);
+  opacity: 0.7;
+}

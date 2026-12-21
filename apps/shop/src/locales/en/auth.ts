@@ -1,0 +1,98 @@
+import type { Message } from "@nb/platform/i18n";
+
+/** Sign in, registration and passwordless codes (owner: checkout). */
+export default {
+  "auth.error.title": "We couldn't sign you in",
+  "auth.error.invalidCredentials": "That email and password don't match. Check them and try again.",
+  "auth.error.locked":
+    "Too many attempts, so sign-in is paused for a minute. You can also sign in with a one-time code.",
+  "auth.error.noPassword":
+    "This account signs in with Google or a one-time code. Use one of those, or reset your password to set one.",
+  "auth.error.resendWait": "You can ask for a new code in a few seconds.",
+  "auth.error.codeInvalid": "That code isn't right. Check the email we sent and try again.",
+  "auth.error.codeExpired": "That code has expired. Ask for a new one.",
+  "auth.error.codeAttempts": "Too many wrong codes. Ask for a new one.",
+  "auth.error.birthDate": "Enter a date of birth in the past.",
+  "auth.error.referralUnknown": "We don't recognise this referral code.",
+  "auth.error.wrongPassword": "Your current password isn't right.",
+  "auth.error.generic": "Something went wrong. Please try again.",
+
+  "auth.login.title": "Sign in",
+  "auth.login.subtitle": "Track orders, check out faster and earn Rewards points.",
+  "auth.login.metaDescription":
+    "Sign in to Nuts & Bolts Shop to track orders, manage returns and use your Rewards points.",
+  "auth.login.method": "How do you want to sign in?",
+  "auth.login.methodPassword": "Password",
+  "auth.login.methodCode": "Email me a code",
+  "auth.login.password": "Password",
+  "auth.login.remember": "Keep me signed in",
+  "auth.login.rememberHint": "For 30 days on this device. Don't use on shared computers.",
+  "auth.login.forgot": "Forgot password?",
+  "auth.login.submit": "Sign in",
+  "auth.login.submitting": "Signing in…",
+  "auth.login.lockedFor": "Try again in {seconds} s",
+  "auth.login.welcome": "Welcome back, {name}!",
+  "auth.login.noAccount": "New to Nuts & Bolts Shop? <register>Create an account</register>",
+  "auth.login.guestCheckout": "Checking out? <guest>Continue as a guest</guest>",
+
+  "auth.code.intro": "We'll email you a 6-digit code. No password needed.",
+  "auth.code.send": "Email me a code",
+  "auth.code.sending": "Sending…",
+  "auth.code.sentTo": "We sent a 6-digit code to {email}. It expires in 10 minutes.",
+  "auth.code.label": "6-digit code",
+  "auth.code.hint": "Check your inbox and spam folder.",
+  "auth.code.verify": "Sign in",
+  "auth.code.verifying": "Checking…",
+  "auth.code.resend": "Send a new code",
+  "auth.code.resendIn": "New code in {seconds} s",
+  "auth.code.changeEmail": "Use a different email",
+  "auth.code.format": "Enter the 6 digits from the email.",
+  "auth.code.demoToast": "Demo: your code is {code}",
+  "auth.code.demoToastBody": "No email is sent in this demo store.",
+  "auth.code.created": "Welcome! Your account for {email} is ready.",
+
+  "auth.demo.title": "Demo accounts",
+  "auth.demo.description":
+    "One click signs you in. The password of every demo account is {password}.",
+  "auth.demo.signInAs": "Sign in as {name} ({email})",
+  "auth.demo.emma": "Orders, returns, Rewards and saved cards",
+  "auth.demo.liam": "New customer: try WELCOME10 on a first order",
+  "auth.demo.operator": "Store operator with back office access",
+
+  "auth.register.title": "Create your account",
+  "auth.register.subtitle": "Join Rewards: {points} welcome points and 10% off your first order.",
+  "auth.register.metaDescription":
+    "Create a Nuts & Bolts Shop account: faster checkout, order tracking and Rewards points.",
+  "auth.register.name": "Full name",
+  "auth.register.password": "Password",
+  "auth.register.birthDate": "Date of birth",
+  "auth.register.birthDateHint":
+    "Optional. For a birthday treat and faster checkout of age-restricted items.",
+  "auth.register.phone": "Mobile number",
+  "auth.register.referral": "Referral code",
+  "auth.register.referralHint": "Optional. Got a code from a friend? You both get rewards.",
+  "auth.register.referredBy": "Referred by {name}: your first order earns them bonus points.",
+  "auth.register.marketing": "Email me offers, new arrivals and Rewards news",
+  "auth.register.marketingHint": "You can unsubscribe at any time.",
+  "auth.register.terms":
+    "By creating an account you agree to our <terms>terms of sale</terms> and <privacy>privacy policy</privacy>.",
+  "auth.register.submit": "Create account",
+  "auth.register.submitting": "Creating your account…",
+  "auth.register.haveAccount": "Already have an account? <login>Sign in</login>",
+  "auth.register.success": "Welcome to Nuts & Bolts Shop, {name}!",
+  "auth.register.successBody": "Use WELCOME10 at checkout for 10% off your first order.",
+
+  "auth.forgot.title": "Reset your password",
+  "auth.forgot.subtitle": "Enter your email and we'll send you a code to set a new password.",
+  "auth.forgot.metaDescription": "Reset the password of your Nuts & Bolts Shop account.",
+  "auth.forgot.send": "Send code",
+  "auth.forgot.sent":
+    "If an account exists for {email}, we've sent a 6-digit code. It expires in 10 minutes.",
+  "auth.forgot.newPassword": "New password",
+  "auth.forgot.confirmPassword": "Confirm new password",
+  "auth.forgot.submit": "Set new password",
+  "auth.forgot.submitting": "Saving…",
+  "auth.forgot.done": "Your password was changed. Sign in with your new password.",
+  "auth.forgot.backToLogin": "Back to sign in",
+  "auth.forgot.step": "Step {step} of {total}",
+} satisfies Record<`auth.${string}`, Message>;

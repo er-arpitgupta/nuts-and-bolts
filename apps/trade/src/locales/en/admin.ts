@@ -1,0 +1,113 @@
+import type { Message } from "@nb/platform/i18n";
+
+export default {
+  "admin.users.notAllowed": "You don't have permission to manage this user.",
+  "admin.users.roleNotAllowed": "You can't assign this role.",
+
+  "admin.users.title": "Users",
+  "admin.users.description":
+    "Invite colleagues, set roles and spending limits, and manage access to your company account.",
+  "admin.users.descriptionAll":
+    "Manage every customer user: roles, spending limits, passwords and access.",
+  "admin.users.invite": "Invite user",
+  "admin.users.inviteTitle": "Invite a user",
+  "admin.users.inviteDescription":
+    "We'll create the account with a temporary password that you share with them.",
+  "admin.users.editTitle": "Edit {name}",
+  "admin.users.edit": "Edit user",
+  "admin.users.created": "{name} has been added.",
+  "admin.users.saved": "Changes to {name} saved.",
+  "admin.users.caption": "Users",
+  "admin.users.searchLabel": "Search users",
+  "admin.users.searchPlaceholder": "Search by name, email or job title",
+  "admin.users.filterRole": "Filter by role",
+  "admin.users.filterStatus": "Filter by status",
+  "admin.users.filterCompany": "Filter by company",
+  "admin.users.allRoles": "All roles",
+  "admin.users.allStatuses": "All statuses",
+  "admin.users.allCompanies": "All companies",
+  "admin.users.resultCount": {
+    zero: "No users found",
+    one: "{count} user",
+    other: "{count} users",
+  },
+  "admin.users.stats.total": "Users",
+  "admin.users.stats.active": "Active",
+  "admin.users.stats.inactive": "Deactivated",
+  "admin.users.col.user": "User",
+  "admin.users.col.jobTitle": "Job title",
+  "admin.users.col.role": "Role",
+  "admin.users.col.company": "Company",
+  "admin.users.col.limit": "Spending limit",
+  "admin.users.col.status": "Status",
+  "admin.users.col.lastLogin": "Last sign-in",
+  "admin.users.active": "Active",
+  "admin.users.inactive": "Deactivated",
+  "admin.users.never": "Never",
+  "admin.users.noLimit": "No limit",
+  "admin.users.actionsFor": "Actions for {name}",
+  "admin.users.cannotManage": "You can't manage this user.",
+  "admin.users.resetPassword": "Reset password",
+  "admin.users.activate": "Activate",
+  "admin.users.deactivate": "Deactivate",
+  "admin.users.activated": "{name} can sign in again.",
+  "admin.users.deactivated": "{name} has been deactivated.",
+  "admin.users.resetTitle": "Reset the password for {name}?",
+  "admin.users.resetBody":
+    "A new temporary password will be generated. Their current password stops working immediately.",
+  "admin.users.deactivateTitle": "Deactivate {name}?",
+  "admin.users.deactivateBody":
+    "Deactivated users can't sign in or place orders until they're activated again. Their order history is kept.",
+  "admin.users.bulkLabel": "Bulk actions",
+  "admin.users.clearSelection": "Clear selection",
+  "admin.users.bulkActivateTitle": {
+    one: "Activate {count} user?",
+    other: "Activate {count} users?",
+  },
+  "admin.users.bulkActivateBody":
+    "They'll be able to sign in and place orders again. Users you can't manage are skipped.",
+  "admin.users.bulkDeactivateTitle": {
+    one: "Deactivate {count} user?",
+    other: "Deactivate {count} users?",
+  },
+  "admin.users.bulkActivated": {
+    zero: "No users needed to be activated.",
+    one: "{count} user activated.",
+    other: "{count} users activated.",
+  },
+  "admin.users.bulkDeactivated": {
+    zero: "No users needed to be deactivated.",
+    one: "{count} user deactivated.",
+    other: "{count} users deactivated.",
+  },
+  "admin.users.bulkSkipped": {
+    one: "{count} user was skipped because you can't manage them.",
+    other: "{count} users were skipped because you can't manage them.",
+  },
+  "admin.users.emptyTitle": "No other users yet",
+  "admin.users.emptyBody":
+    "Invite colleagues so they can order, approve and manage purchasing with you.",
+  "admin.users.fields.name": "Full name",
+  "admin.users.fields.email": "Work email",
+  "admin.users.fields.emailLocked": "The sign-in email can't be changed.",
+  "admin.users.fields.role": "Role",
+  "admin.users.fields.jobTitle": "Job title",
+  "admin.users.fields.limit": "Spending limit (USD)",
+  "admin.users.fields.limitHint": "Orders above this amount are sent to an approver.",
+  "admin.users.fields.noLimit": "No spending limit",
+  "admin.users.fields.noLimitHint": "Orders by this user never need approval.",
+  "admin.users.fields.company": "Company",
+  "admin.users.roleHint.buyer":
+    "Can browse, request quotes and place orders up to their spending limit.",
+  "admin.users.roleHint.approver":
+    "Can also approve or reject the team's orders and see company orders.",
+  "admin.users.roleHint.admin": "Full access: users, company settings, orders and approvals.",
+  "admin.users.createdTitle": "User added",
+  "admin.users.resetDoneTitle": "Password reset",
+  "admin.users.tempFor": "Temporary password for {name} ({email})",
+  "admin.users.tempPassword": "Temporary password",
+  "admin.users.tempHint":
+    "This password is shown only once. Share it securely and ask them to change it after they sign in.",
+  "admin.users.copied": "Copied",
+  "admin.users.copyFailed": "Couldn't copy. Select the password and copy it manually.",
+} satisfies Record<`admin.${string}`, Message>;

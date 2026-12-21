@@ -1,0 +1,97 @@
+import type { Message } from "@nb/platform/i18n";
+
+export default {
+  "quickOrder.title": "Quick order",
+  "quickOrder.description":
+    "Add many products at once by SKU: type them, paste from a spreadsheet or upload a CSV file.",
+  "quickOrder.modes": "How do you want to add products?",
+  "quickOrder.mode.entry": "Enter SKUs",
+  "quickOrder.mode.paste": "Paste list",
+  "quickOrder.mode.upload": "Upload CSV",
+
+  "quickOrder.entry.product": "SKU or product",
+  "quickOrder.entry.productFor": "SKU or product, line {line}",
+  "quickOrder.entry.quantityFor": "Quantity, line {line}",
+  "quickOrder.entry.placeholder": "Type a SKU or product name…",
+  "quickOrder.entry.addRow": "Add line",
+  "quickOrder.entry.addRows": "Add 5 lines",
+  "quickOrder.entry.removeRow": "Remove line {line}",
+  "quickOrder.entry.clear": "Clear lines",
+  "quickOrder.entry.hint": "Press <kbd>Enter</kbd> in a quantity to jump to the next line.",
+  "quickOrder.entry.unitPrice": "{price} / unit",
+
+  "quickOrder.paste.label": "SKUs and quantities",
+  "quickOrder.paste.hint":
+    "One product per line: SKU and quantity separated by a comma, tab or space. You can copy two columns straight from Excel or Google Sheets.",
+  "quickOrder.paste.placeholder": "SKU-001, 24\nSKU-002\t10\nSKU-003 6",
+  "quickOrder.paste.example": "Insert example",
+  "quickOrder.paste.lines": { zero: "No lines", one: "{count} line", other: "{count} lines" },
+
+  "quickOrder.upload.drop": "Drop a CSV file here or click to browse",
+  "quickOrder.upload.dropActive": "Drop the file to upload it",
+  "quickOrder.upload.hint": "Columns: SKU and quantity. A header row is optional. Up to 1 MB.",
+  "quickOrder.upload.template": "Download template",
+  "quickOrder.upload.loaded": {
+    one: "{count} row read from {name}",
+    other: "{count} rows read from {name}",
+  },
+  "quickOrder.upload.remove": "Remove file",
+  "quickOrder.upload.invalidType": "Upload a .csv or .txt file.",
+  "quickOrder.upload.tooLarge": "The file is larger than 1 MB.",
+  "quickOrder.upload.empty": "The file doesn't contain any rows.",
+  "quickOrder.upload.readError": "We couldn't read this file.",
+  "quickOrder.template.sku": "SKU",
+  "quickOrder.template.quantity": "Quantity",
+
+  "quickOrder.results.title": "Check your lines",
+  "quickOrder.results.caption": "Quick order lines and their status",
+  "quickOrder.results.empty":
+    "Add SKUs above and they'll be checked here: prices, minimum quantities and availability.",
+  "quickOrder.results.ready": {
+    zero: "No lines ready",
+    one: "{count} line ready",
+    other: "{count} lines ready",
+  },
+  "quickOrder.results.adjusted": { one: "{count} adjusted", other: "{count} adjusted" },
+  "quickOrder.results.errors": { one: "{count} error", other: "{count} errors" },
+  "quickOrder.results.estimatedTotal": "Estimated total",
+  "quickOrder.results.skipped": {
+    one: "{count} line with an error will be skipped.",
+    other: "{count} lines with errors will be skipped.",
+  },
+  "quickOrder.col.line": "Line",
+  "quickOrder.col.product": "Product",
+  "quickOrder.col.requested": "Requested",
+  "quickOrder.col.quantity": "Order qty",
+  "quickOrder.col.total": "Line total",
+  "quickOrder.status.ok": "Ready",
+  "quickOrder.status.adjusted": "Adjusted",
+  "quickOrder.status.error": "Error",
+  "quickOrder.issue.unknownSku": "SKU not found",
+  "quickOrder.issue.missingSku": "SKU missing",
+  "quickOrder.issue.invalidQuantity": "Enter a whole number greater than 0",
+  "quickOrder.issue.belowMoq": "Raised to the minimum order of {count}",
+  "quickOrder.issue.notPackMultiple": "Rounded up to whole packs of {count}",
+  "quickOrder.issue.tooMany": "Capped at {count} per line",
+  "quickOrder.issue.merged": "Duplicate SKUs merged",
+
+  "quickOrder.addToCart": { one: "Add {count} line to cart", other: "Add {count} lines to cart" },
+  "quickOrder.saveAsList": "Save as list",
+  "quickOrder.requestQuote": "Request a quote",
+  "quickOrder.listName": "Quick order {date}",
+
+  "quickOrder.tips.title": "Good to know",
+  "quickOrder.tips.case": "SKUs are not case-sensitive.",
+  "quickOrder.tips.merge": "Repeated SKUs are combined into one line.",
+  "quickOrder.tips.packs": "Quantities are rounded up to whole packs and the minimum order.",
+  "quickOrder.tips.tiers": "Volume prices apply automatically.",
+
+  "quickOrder.picker.noMatches": "No products match “{query}”",
+  "quickOrder.picker.results": {
+    zero: "No suggestions",
+    one: "{count} suggestion",
+    other: "{count} suggestions",
+  },
+  "quickOrder.picker.moq": "MOQ {count}",
+  "quickOrder.picker.loading": "Loading products…",
+} satisfies Record<`quickOrder.${string}`, Message>;

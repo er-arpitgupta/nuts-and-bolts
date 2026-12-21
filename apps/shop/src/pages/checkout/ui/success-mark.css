@@ -1,0 +1,106 @@
+/* Order confirmation: a check mark that draws itself inside a popping circle, with a soft pulse
+   and a burst of dots. Colours come from theme tokens; reduced motion shows the end state (the
+   global prefers-reduced-motion rule shortens every animation). */
+
+.order-success {
+  --mark: var(--success);
+  --mark-soft: var(--success-soft);
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 6rem;
+  height: 6rem;
+}
+
+.order-success__disc {
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background: var(--mark-soft);
+  animation: order-success-pop 560ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.order-success__pulse {
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  border: 2px solid var(--mark);
+  opacity: 0;
+  animation: order-success-pulse 1.6s cubic-bezier(0.16, 1, 0.3, 1) 500ms 2;
+}
+
+.order-success__icon {
+  position: relative;
+  width: 3rem;
+  height: 3rem;
+  color: var(--mark);
+}
+
+.order-success__circle {
+  stroke-dasharray: 151;
+  stroke-dashoffset: 151;
+  animation: order-success-draw 650ms cubic-bezier(0.65, 0, 0.35, 1) 150ms forwards;
+}
+
+.order-success__check {
+  stroke-dasharray: 40;
+  stroke-dashoffset: 40;
+  animation: order-success-draw 420ms cubic-bezier(0.65, 0, 0.35, 1) 650ms forwards;
+}
+
+.order-success__dot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0.5rem;
+  height: 0.5rem;
+  margin: -0.25rem;
+  border-radius: 9999px;
+  background: var(--mark);
+  opacity: 0;
+  animation: order-success-burst 900ms cubic-bezier(0.16, 1, 0.3, 1) 700ms both;
+}
+
+.order-success__dot:nth-child(even) {
+  background: var(--primary);
+  width: 0.375rem;
+  height: 0.375rem;
+}
+
+@keyframes order-success-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes order-success-pop {
+  from {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+}
+
+@keyframes order-success-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+
+@keyframes order-success-burst {
+  0% {
+    transform: translate(0, 0) scale(0.3);
+    opacity: 0;
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--x), var(--y)) scale(1);
+    opacity: 0;
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "@nb/ui",
+  "private": true,
+  "version": "3.0.0",
+  "description": "Nuts & Bolts design system: components, design tokens and core UI strings.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./styles.css": "./src/styles.css",
+    "./locales": "./src/locales/index.ts",
+    "./locales/en": "./src/locales/en/index.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/noto-sans-arabic": "^5.3.1",
+    "@fontsource-variable/noto-sans-devanagari": "^5.3.2",
+    "@nb/platform": "*",
+    "lucide-react": "^1.92.0",
+    "react-router": "^7.18.7",
+    "zustand": "^5.1.0"
+  },
+  "peerDependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@nb/test-utils": "*"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  // Solution file: `tsc -b` type-checks every package and app. Packages are consumed as TypeScript
+  // source (see each package.json "exports"), so each project also checks the code it imports.
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.node.json" },
+    { "path": "./packages/platform/tsconfig.json" },
+    { "path": "./packages/ui/tsconfig.json" },
+    { "path": "./packages/commerce/tsconfig.json" },
+    { "path": "./packages/test-utils/tsconfig.json" },
+    { "path": "./apps/trade/tsconfig.json" },
+    { "path": "./apps/trade/tsconfig.node.json" },
+    { "path": "./apps/shop/tsconfig.json" },
+    { "path": "./apps/shop/tsconfig.node.json" }
+  ]
+}

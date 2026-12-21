@@ -1,0 +1,5 @@
+# Normalise line endings: LF in the repository and in working trees (matches Prettier's endOfLine).
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.webp binary

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Gadgets, fashion, beauty and home · Nuts &amp; Bolts Shop</title>
+    <meta
+      name="description"
+      content="Shop smartphones, laptops, fashion, watches, beauty and home décor at Nuts &amp; Bolts Shop: flash deals, free delivery over the threshold, free returns and rewards."
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="color-scheme" content="light dark" />
+    <!--
+      Link previews (LinkedIn, X, Slack, WhatsApp…). Crawlers don't run JS, so these static tags are
+      what they see; usePageMeta updates them per page for the browser. %VITE_SITE_URL% is the live
+      origin on Netlify (netlify.toml) and empty locally, because link previews need absolute URLs.
+      Keep the title and description in sync with the home page ("home.title", "home.metaDescription"
+      in src/locales/en/home.ts).
+    -->
+    <meta property="og:site_name" content="Nuts &amp; Bolts Shop" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Gadgets, fashion, beauty and home · Nuts &amp; Bolts Shop" />
+    <meta
+      property="og:description"
+      content="Shop smartphones, laptops, fashion, watches, beauty and home décor at Nuts &amp; Bolts Shop: flash deals, free delivery over the threshold, free returns and rewards."
+    />
+    <meta property="og:url" content="%VITE_SITE_URL%/" />
+    <meta property="og:image" content="%VITE_SITE_URL%/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Nuts &amp; Bolts Shop: Shopping, made joyful." />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- The catalogue API and its image CDN: start the TLS handshakes early. -->
+    <link rel="preconnect" href="https://dummyjson.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.dummyjson.com" />
+
+    <!--
+      Apply the saved theme, language and text direction before the first paint, so there is no
+      flash of the wrong theme or layout direction. Reads the "nbs:prefs" store written by
+      @nb/platform/preferences (VITE_STORAGE_PREFIX + "prefs"); keep the two in sync.
+    -->
+    <script>
+      (function () {
+        var root = document.documentElement;
+        try {
+          var stored = JSON.parse(localStorage.getItem("nbs:prefs") || "null");
+          var prefs = (stored && stored.state) || {};
+          var theme = prefs.theme || "system";
+          var dark =
+            theme === "dark" ||
+            (theme !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+          root.dataset.theme = dark ? "dark" : "light";
+          root.style.colorScheme = dark ? "dark" : "light";
+          if (prefs.language) {
+            root.lang = prefs.language;
+            root.dir = prefs.language === "ar" ? "rtl" : "ltr";
+          }
+        } catch (error) {
+          root.dataset.theme = "light";
+        }
+      })();
+    </script>
+  </head>
+
+  <body>
+    <noscript>
+      <p style="padding: 24px; font-family: system-ui, sans-serif">
+        This shop needs JavaScript to run. Please enable JavaScript and reload the page.
+      </p>
+    </noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/app/main.tsx"></script>
+  </body>
+</html>

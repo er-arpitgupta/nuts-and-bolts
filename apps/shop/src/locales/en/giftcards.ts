@@ -1,0 +1,83 @@
+import type { Message } from "@nb/platform/i18n";
+
+/** Gift cards (owner: checkout). */
+export default {
+  "giftcards.title": "Gift cards",
+  "giftcards.metaDescription":
+    "Send a Nuts & Bolts Shop e-gift card from $10 to $500, delivered by email on the day you choose.",
+  "giftcards.hero.title": "Give them exactly what they want",
+  "giftcards.hero.body":
+    "E-gift cards from {min} to {max}, emailed on the day you choose and valid for 5 years.",
+  "giftcards.tabs.label": "Gift card options",
+  "giftcards.tabs.buy": "Buy a gift card",
+  "giftcards.tabs.balance": "Check a balance",
+
+  "giftcards.buy.amount": "Amount",
+  "giftcards.buy.custom": "Other amount",
+  "giftcards.buy.customHint": "Whole dollars from {min} to {max}.",
+  "giftcards.buy.amountRange": "Choose a whole-dollar amount from {min} to {max}.",
+  "giftcards.buy.design": "Design",
+  "giftcards.buy.recipientName": "Recipient's name",
+  "giftcards.buy.recipientEmail": "Recipient's email",
+  "giftcards.buy.senderName": "Your name",
+  "giftcards.buy.message": "Personal message",
+  "giftcards.buy.messageHint": "Optional, up to {count} characters.",
+  "giftcards.buy.deliverOn": "Delivery date",
+  "giftcards.buy.deliverOnHint": "We email the gift card on this day.",
+  "giftcards.buy.deliverOnPast": "Choose today or a later date.",
+  "giftcards.buy.preview": "Preview",
+  "giftcards.buy.continue": "Continue to payment",
+  "giftcards.buy.payTitle": "Pay for your gift card",
+  "giftcards.buy.payFor": "{amount} e-gift card for {name}",
+  "giftcards.buy.pay": "Pay {amount}",
+  "giftcards.buy.paying": "Processing payment…",
+  "giftcards.buy.edit": "Edit details",
+  "giftcards.buy.successTitle": "Your gift card is on its way",
+  "giftcards.buy.successBody": "{name} will get the {amount} gift card at {email} on {date}.",
+  "giftcards.buy.code": "Gift card code",
+  "giftcards.buy.demoCode": "Demo store: the code is shown here so you can try it at checkout.",
+  "giftcards.buy.copy": "Copy code",
+  "giftcards.buy.another": "Buy another gift card",
+  "giftcards.buy.stepDetails": "Details",
+  "giftcards.buy.stepPayment": "Payment",
+
+  "giftcards.design.celebrate": "Celebrate",
+  "giftcards.design.birthday": "Happy birthday",
+  "giftcards.design.thanks": "Thank you",
+  "giftcards.design.holiday": "Happy holidays",
+  "giftcards.design.classic": "Classic",
+
+  "giftcards.card.label": "{design} gift card worth {amount}",
+  "giftcards.card.to": "To {name}",
+  "giftcards.card.from": "From {name}",
+
+  "giftcards.balance.title": "Check your balance",
+  "giftcards.balance.description": "Enter the code from your gift card email.",
+  "giftcards.balance.code": "Gift card code",
+  "giftcards.balance.submit": "Check balance",
+  "giftcards.balance.checking": "Checking…",
+  "giftcards.balance.result": "{amount} available",
+  "giftcards.balance.of": "of {amount}",
+  "giftcards.balance.validUntil": "Valid until {date}",
+  "giftcards.balance.expiredOn": "Expired on {date}",
+  "giftcards.balance.history": "Activity",
+  "giftcards.balance.use": "Shop now and pay with it at checkout",
+
+  "giftcards.entry.issue": "Issued",
+  "giftcards.entry.redeem": "Used for order {number}",
+  "giftcards.entry.refund": "Refunded from order {number}",
+
+  "giftcards.problem.format": "Enter the 16-character code, for example GIFT-2026-DEMO-0050.",
+  "giftcards.problem.unknown": "We can't find a gift card with this code.",
+  "giftcards.problem.expired": "This gift card has expired.",
+  "giftcards.problem.empty": "This gift card has no balance left.",
+  "giftcards.problem.duplicate": "You've already added this gift card.",
+
+  "giftcards.mine.title": "Your gift cards",
+  "giftcards.mine.sentTo": "Sent to {name}",
+  "giftcards.mine.storeCredit": "Store credit",
+  "giftcards.mine.received": "Received",
+  "giftcards.mine.balance": "{amount} left",
+  "giftcards.terms":
+    "Gift cards can be used for anything in our store and can't be exchanged for cash. Treat the code like cash.",
+} satisfies Record<`giftcards.${string}`, Message>;

@@ -1,0 +1,5 @@
+/* Nuts & Bolts Trade styles: the shared design system plus this app's sources. */
+@import "@nb/ui/styles.css";
+
+/* The shared packages live outside this app's folder; scan them for class names too. */
+@source "../../../../../packages";

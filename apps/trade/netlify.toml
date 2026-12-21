@@ -1,0 +1,26 @@
+# Netlify site: Nuts & Bolts Trade (B2B).
+# Netlify UI: Package directory = apps/trade, Base directory = empty (repository root).
+# Paths here are relative to the repository root, where dependencies are installed and the build runs.
+# VITE_SHOP_URL (the Shop site's public URL) defaults to https://nuts-and-bolts-shop.netlify.app in .env;
+# override it in this site's environment variables if the Shop moves to another domain.
+
+[build]
+  # VITE_SITE_URL defaults to the site's primary URL (Netlify's $URL, the custom domain once added),
+  # so canonical/Open Graph URLs and sitemap.xml point at the live site.
+  command = 'VITE_SITE_URL="${VITE_SITE_URL:-$URL}" npm run build -w @nb/trade'
+  publish = "apps/trade/dist"
+  # Skip the build when nothing Trade depends on changed. A redeploy of the same commit (e.g. after
+  # changing an environment variable) always builds.
+  ignore = '[ -z "$CACHED_COMMIT_REF" ] || [ "$CACHED_COMMIT_REF" = "$COMMIT_REF" ] && exit 1; git diff --quiet "$CACHED_COMMIT_REF" "$COMMIT_REF" -- apps/trade packages tooling package.json package-lock.json .nvmrc'
+
+# Client-side routing: paths without a matching file (/products, /account/orders…) get the app shell.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Vite's hashed bundles never change, so browsers may keep them forever.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

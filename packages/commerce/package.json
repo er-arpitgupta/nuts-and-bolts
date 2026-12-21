@@ -1,0 +1,41 @@
+{
+  "name": "@nb/commerce",
+  "private": true,
+  "version": "3.0.0",
+  "description": "Channel-neutral commerce building blocks shared by Nuts & Bolts Trade and Nuts & Bolts Shop: product model, catalogue client and query engine, product card frame and rail, customer-account basics (validation, addresses, passwords), store locator, notifications, search, compare, help centre, contact page and their strings.",
+  "type": "module",
+  "exports": {
+    "./config": "./src/config.ts",
+    "./account": "./src/account/index.ts",
+    "./account/ui": "./src/account/ui.ts",
+    "./account/google": "./src/account/google/index.ts",
+    "./product": "./src/product/index.ts",
+    "./compare": "./src/compare/index.ts",
+    "./contact": "./src/contact/index.ts",
+    "./errors/*": "./src/errors/*.tsx",
+    "./help": "./src/help/index.ts",
+    "./location": "./src/location/index.ts",
+    "./notification": "./src/notification/index.ts",
+    "./preferences": "./src/preferences/index.ts",
+    "./search": "./src/search/index.ts",
+    "./shell": "./src/shell/index.ts",
+    "./locales": "./src/locales/index.ts",
+    "./locales/en": "./src/locales/en/index.ts"
+  },
+  "dependencies": {
+    "@nb/platform": "*",
+    "@nb/ui": "*",
+    "@react-oauth/google": "^0.12.2",
+    "@tanstack/react-query": "^5.108.7",
+    "jwt-decode": "^4.0.0",
+    "lucide-react": "^1.92.0",
+    "react-router": "^7.18.7",
+    "zustand": "^5.1.0"
+  },
+  "peerDependencies": {
+    "react": "^19.1.1"
+  },
+  "devDependencies": {
+    "@nb/test-utils": "*"
+  }
+}
